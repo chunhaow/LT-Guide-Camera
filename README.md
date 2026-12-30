@@ -2,6 +2,8 @@
 
 A 3D-printable guide camera for a 1.25-inch telescope focuser. Four 8 mm spacers connect the IMX290 sensor board to the USB-C board. Four recessed socket-head screws secure the removable rear lid. A rigid light shield fits between the housing and nosepiece without an O-ring or foam gasket.
 
+I recommend printing all four parts in **opaque black ABS** at 100% scale.
+
 **[Get the 3D print profile on MakerWorld](https://makerworld.com/en/models/3866230-guide-camera-for-astrophotography#profileId-4474972)**
 
 [Build guide](BUILD.md) · [SolidCraft assembly](cad/solidcraft/GuideCamera-28-Wide-notch.sc) · [STEP assembly](cad/step/GuideCamera-28-Wide-notch.step) · [Print files](print/) · [USB PCB](pcb/README.md) · [Gallery](images/README.md)
