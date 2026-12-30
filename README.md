@@ -2,6 +2,8 @@
 
 A 3D-printable guide camera for a 1.25-inch telescope focuser. Four 8 mm spacers connect the IMX290 sensor board to the USB-C board. Four recessed socket-head screws secure the removable rear lid. A rigid light shield fits between the housing and nosepiece without an O-ring or foam gasket.
 
+The housing can also fit **IMX662** and other camera modules if their board dimensions, mounting holes and sensor position match the IMX290 reference.
+
 I recommend printing all four parts in **opaque black ABS** at 100% scale.
 
 **[Get the 3D print profile on MakerWorld](https://makerworld.com/en/models/3866230-guide-camera-for-astrophotography#profileId-4474972)**
@@ -12,7 +14,9 @@ I recommend printing all four parts in **opaque black ABS** at 100% scale.
 
 ## Before you build
 
-**Measure the four inner mounting holes on the sensor board.** This housing uses a **28 × 28 mm** square. The USB board accepts either 27.5 or 28 mm spacing, but the housing has fixed mounts. Try the [28 mm mounting gauge](print/fit-checks/mount-check-28.stl) before printing the enclosure.
+The reference board measures **38.3 × 38.3 mm**. Its four inner mounting holes form a **28 × 28 mm** square centered on the sensor. The housing has fixed 28 mm mounts, while the USB board accepts either 27.5 or 28 mm spacing.
+
+Try the [28 mm mounting gauge](print/fit-checks/mount-check-28.stl) before printing the enclosure. Check that the components and cable have room, and verify the module’s USB pinout before connecting power.
 
 The USB board has a 15.5 mm notch for an offset or centered sensor connector. Check the [connector and board thickness notes](pcb/README.md) before ordering a PCB. The images are CAD renders. Physical fit, electrical operation, focus and light exclusion still need testing on a build.
 
